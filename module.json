@@ -1,0 +1,23 @@
+{
+  "id": "lancer-operation-small-change",
+  "title": "LANCER: Operation Small Change",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "12"
+  },
+  "packs": [
+    {
+      "name": "operation-small-change",
+      "label": "Operation Small Change",
+      "path": "packs/operation-small-change",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "lancer",
+      "flags": {}
+    }
+  ]
+}

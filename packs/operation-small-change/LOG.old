@@ -1,0 +1,7 @@
+2026/04/23-09:49:19.780 17c4 Recovering log #11
+2026/04/23-09:49:19.782 17c4 Delete type=0 #11
+2026/04/23-09:49:19.782 17c4 Delete type=3 #10
+2026/04/23-13:22:27.146 5a84 Level-0 table #15: started
+2026/04/23-13:22:27.157 5a84 Level-0 table #15: 89694 bytes OK
+2026/04/23-13:22:27.158 5a84 Delete type=0 #13
+2026/04/23-13:22:27.161 5a84 Manual compaction at level-0 from '!adventures!1UFtUDqqOaaZDUDB' @ 72057594037927935 : 1 .. '!adventures!1UFtUDqqOaaZDUDB' @ 0 : 0; will stop at (end)
